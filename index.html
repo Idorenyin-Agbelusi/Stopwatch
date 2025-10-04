@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link href="index.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div><button id="themeToggle">Toggle Theme</button></div>
+    <div class="container">
+        <div id="display">00:00:00.000</div>
+        <div class="table-container" id="tableContainer">
+            <table id="lapsTable" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>Lap</th>
+                        <th>Lap Time</th>
+                        <th>Overall Time</th>
+                    </tr>
+                </thead>
+                <tbody id="lapsBody"></tbody>
+            </table>
+        </div>
+        <div>
+            <button id="lapReset" class="button">Lap</button>
+            <button id="startStop" class="button">Start</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
